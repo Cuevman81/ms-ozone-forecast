@@ -1,5 +1,20 @@
 [
   {
+    "Run_Date": "2026-12-13",
+    "Target_Date": "2026-12-14",
+    "Observed_O3": null,
+    "RF_Pred": 0.0271,
+    "AQM_06_Reg": 0.0478,
+    "AQM_06_BC": 0.0387,
+    "AQM_12_Reg": 0.0474,
+    "AQM_12_BC": 0.0356,
+    "Met_Temp_F": 60,
+    "Met_Dewp_F": 46,
+    "Met_WS_kts": 6.7,
+    "Met_WD_deg": 224,
+    "Forecast_Type": "operational"
+  },
+  {
     "Run_Date": "2026-12-12",
     "Target_Date": "2026-12-13",
     "Observed_O3": null,
@@ -32,7 +47,7 @@
   {
     "Run_Date": "2026-12-10",
     "Target_Date": "2026-12-11",
-    "Observed_O3": null,
+    "Observed_O3": 0.033,
     "RF_Pred": 0.0253,
     "AQM_06_Reg": 0.0369,
     "AQM_06_BC": 0.0289,

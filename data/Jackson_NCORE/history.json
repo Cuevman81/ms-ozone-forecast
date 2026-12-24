@@ -8,10 +8,10 @@
     "AQM_06_BC": 0.035,
     "AQM_12_Reg": 0.0397,
     "AQM_12_BC": 0.0371,
-    "Met_Temp_F": 51,
-    "Met_Dewp_F": 21,
-    "Met_WS_kts": 4.3,
-    "Met_WD_deg": 229,
+    "Met_Temp_F": 50,
+    "Met_Dewp_F": 19,
+    "Met_WS_kts": 4,
+    "Met_WD_deg": 233,
     "Forecast_Type": "operational"
   },
   {

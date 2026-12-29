@@ -323,7 +323,7 @@
           "r2": null
         }
       },
-      "n_rows": 820,
+      "n_rows": 821,
       "n_scorable": 809
     },
     "operational": {
@@ -488,7 +488,7 @@
           "r2": null
         }
       },
-      "n_rows": 130,
+      "n_rows": 131,
       "n_scorable": 128
     },
     "hindcast": {

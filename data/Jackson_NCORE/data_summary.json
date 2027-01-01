@@ -1,38 +1,11 @@
 {
-  "total_records": 4840,
-  "latest_date": "2026-12-30",
+  "total_records": 4841,
+  "latest_date": "2026-12-31",
   "earliest_date": "2013-07-01",
   "completeness_pct": 100,
   "years_span": 13.5,
   "days_behind": 1,
   "last_5_rows": [
-    {
-      "date": "2026-12-26",
-      "O3": 0.042,
-      "station": "JAN",
-      "max_temp_f": 64,
-      "min_temp_f": 27,
-      "max_dewpoint_f": 47,
-      "min_dewpoint_f": 23,
-      "precip_in": 0.18,
-      "ws": 8.6343,
-      "wd": 165.295,
-      "min_rh": 46.0119,
-      "avg_rh": 63.034,
-      "max_rh": 84.7758,
-      "snow_in": 0,
-      "snowd_in": null,
-      "min_feel": 20.4177,
-      "avg_feel": 45.9657,
-      "max_feel": 62,
-      "max_wind_speed_kts": 15,
-      "max_wind_gust_kts": 22,
-      "srad_mj": null,
-      "climo_high_f": 57.9,
-      "climo_low_f": 37.6,
-      "climo_precip_in": 0.17,
-      "network": null
-    },
     {
       "date": "2026-12-27",
       "O3": 0.036,
@@ -85,7 +58,7 @@
       "climo_high_f": 57.6,
       "climo_low_f": 37.4,
       "climo_precip_in": 0.16,
-      "network": "MS_ASOS"
+      "network": null
     },
     {
       "date": "2026-12-29",
@@ -112,7 +85,7 @@
       "climo_high_f": 57.5,
       "climo_low_f": 37.3,
       "climo_precip_in": 0.17,
-      "network": "MS_ASOS"
+      "network": null
     },
     {
       "date": "2026-12-30",
@@ -139,7 +112,34 @@
       "climo_high_f": 57.4,
       "climo_low_f": 37.2,
       "climo_precip_in": 0.16,
-      "network": "MS_ASOS"
+      "network": null
+    },
+    {
+      "date": "2026-12-31",
+      "O3": 0.036,
+      "station": null,
+      "max_temp_f": null,
+      "min_temp_f": null,
+      "max_dewpoint_f": null,
+      "min_dewpoint_f": null,
+      "precip_in": null,
+      "ws": null,
+      "wd": null,
+      "min_rh": null,
+      "avg_rh": null,
+      "max_rh": null,
+      "snow_in": null,
+      "snowd_in": null,
+      "min_feel": null,
+      "avg_feel": null,
+      "max_feel": null,
+      "max_wind_speed_kts": null,
+      "max_wind_gust_kts": null,
+      "srad_mj": null,
+      "climo_high_f": null,
+      "climo_low_f": null,
+      "climo_precip_in": null,
+      "network": null
     }
   ]
 }
